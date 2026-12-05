@@ -1,0 +1,7 @@
+Category,Dataset,Affected_Records,Percentage,Affected_Stations,Primary_Reason
+A. Exact Duplicate Rows,air_quality_hourly_2025.csv,0,0.0,0,No exact duplicate rows found; unique sensor transmission log.
+A. Exact Duplicate Rows,aqi_history_2017_2023.csv,0,0.0,0,No exact duplicate rows found in historical archive.
+B. Duplicate Station ID + Timestamp,air_quality_hourly_2025.csv,0,0.0,0,No temporal collision for same station ID in 2025 telemetry.
+B. Duplicate Station ID + Date (Historical),aqi_history_2017_2023.csv,42257,41.1284,4,CPCB Station ID multiplexing across distinct physical stations in multiple states.
+D. Duplicate Station Names,stations.csv,0,0.0,0,All 48 station names in canonical registry are unique.
+E. Duplicate Geographical Identities,aqi_history_2017_2023.csv,48578,47.2806,4,85 unique station names multiplexed across 4 station IDs in historical data.

@@ -1,0 +1,114 @@
+Station ID,Station Name,Timestamp_IST,PM2.5 (µg/m³),PM10 (µg/m³),Anomaly_Type,Anomaly_Description,BP (mmHg),VWS (m/s)
+site_256,"Golden Temple, Amritsar - PPCB",2025-06-26 23:30:00,999.99,,POSSIBLE_SENSOR_ANOMALY,PM2.5 Beta-Attenuation monitor saturation ceiling reached (999.00-999.99 ug/m3),,
+site_256,"Golden Temple, Amritsar - PPCB",2025-06-27 00:30:00,999.99,,POSSIBLE_SENSOR_ANOMALY,PM2.5 Beta-Attenuation monitor saturation ceiling reached (999.00-999.99 ug/m3),,
+site_256,"Golden Temple, Amritsar - PPCB",2025-07-06 00:30:00,999.99,,POSSIBLE_SENSOR_ANOMALY,PM2.5 Beta-Attenuation monitor saturation ceiling reached (999.00-999.99 ug/m3),,
+site_256,"Golden Temple, Amritsar - PPCB",2025-07-06 04:30:00,999.99,,POSSIBLE_SENSOR_ANOMALY,PM2.5 Beta-Attenuation monitor saturation ceiling reached (999.00-999.99 ug/m3),,
+site_256,"Golden Temple, Amritsar - PPCB",2025-07-06 06:30:00,999.99,,POSSIBLE_SENSOR_ANOMALY,PM2.5 Beta-Attenuation monitor saturation ceiling reached (999.00-999.99 ug/m3),,
+site_256,"Golden Temple, Amritsar - PPCB",2025-07-06 07:30:00,999.99,,POSSIBLE_SENSOR_ANOMALY,PM2.5 Beta-Attenuation monitor saturation ceiling reached (999.00-999.99 ug/m3),,
+site_256,"Golden Temple, Amritsar - PPCB",2025-07-13 12:30:00,999.99,,POSSIBLE_SENSOR_ANOMALY,PM2.5 Beta-Attenuation monitor saturation ceiling reached (999.00-999.99 ug/m3),,
+site_256,"Golden Temple, Amritsar - PPCB",2025-07-13 13:30:00,999.99,,POSSIBLE_SENSOR_ANOMALY,PM2.5 Beta-Attenuation monitor saturation ceiling reached (999.00-999.99 ug/m3),,
+site_256,"Golden Temple, Amritsar - PPCB",2025-07-13 14:30:00,999.99,,POSSIBLE_SENSOR_ANOMALY,PM2.5 Beta-Attenuation monitor saturation ceiling reached (999.00-999.99 ug/m3),,
+site_256,"Golden Temple, Amritsar - PPCB",2025-07-13 15:30:00,999.99,,POSSIBLE_SENSOR_ANOMALY,PM2.5 Beta-Attenuation monitor saturation ceiling reached (999.00-999.99 ug/m3),,
+site_256,"Golden Temple, Amritsar - PPCB",2025-07-21 06:30:00,999.99,,POSSIBLE_SENSOR_ANOMALY,PM2.5 Beta-Attenuation monitor saturation ceiling reached (999.00-999.99 ug/m3),,
+site_1422,"Dwarka-Sector 8, Delhi - DPCC ",2025-10-26 23:30:00,150.0,1000.0,POSSIBLE_SENSOR_ANOMALY,PM10 analyzer upper scale clamp reached (1000.00 ug/m3),,
+site_5043,"Sector-7, Kurukshetra - HSPCB",2025-10-21 04:30:00,960.87,999.99,POSSIBLE_SENSOR_ANOMALY,PM10 analyzer upper scale clamp reached (1000.00 ug/m3),,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 06:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",981.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 07:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 08:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 09:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 10:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 11:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 12:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 13:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 14:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 15:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 16:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 17:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 18:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",981.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 19:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 20:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",981.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 21:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",981.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 22:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-01 23:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 00:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",981.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 01:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 02:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 03:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 04:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 05:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 06:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 07:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 08:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 09:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 10:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 11:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 12:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 13:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 14:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 15:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 16:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 17:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 18:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 19:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 20:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 21:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 22:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-02 23:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-03 00:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-03 01:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-03 02:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-03 03:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-03 04:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-03 05:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-03 06:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_1420,"Ashok Vihar, Delhi - DPCC",2025-01-03 07:30:00,,,POSSIBLE_INVALID_VALUE,"Barometric pressure exceeds physical atmospheric limit (>850 mmHg), transducer drift or raw hPa",982.0,
+site_147,"MD University, Rohtak - HSPCB",2025-01-04 05:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.17
+site_147,"MD University, Rohtak - HSPCB",2025-01-04 06:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.21
+site_147,"MD University, Rohtak - HSPCB",2025-01-09 23:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.24
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 00:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.41
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 01:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.47
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 02:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.47
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 03:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.46
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 04:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.53
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 05:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.53
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 06:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.53
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 07:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.4
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 08:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.48
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 09:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.61
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 10:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.56
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 11:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.4
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 12:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.46
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 13:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.48
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 14:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.52
+site_147,"MD University, Rohtak - HSPCB",2025-01-10 15:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.57
+site_147,"MD University, Rohtak - HSPCB",2025-01-16 00:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.29
+site_147,"MD University, Rohtak - HSPCB",2025-01-16 01:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.37
+site_147,"MD University, Rohtak - HSPCB",2025-11-18 01:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.34
+site_147,"MD University, Rohtak - HSPCB",2025-11-18 02:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.37
+site_147,"MD University, Rohtak - HSPCB",2025-11-18 03:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.58
+site_147,"MD University, Rohtak - HSPCB",2025-11-18 04:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.73
+site_147,"MD University, Rohtak - HSPCB",2025-11-18 06:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.25
+site_147,"MD University, Rohtak - HSPCB",2025-11-18 08:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.05
+site_147,"MD University, Rohtak - HSPCB",2025-11-18 09:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.54
+site_147,"MD University, Rohtak - HSPCB",2025-11-18 10:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.17
+site_147,"MD University, Rohtak - HSPCB",2025-11-18 11:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.82
+site_147,"MD University, Rohtak - HSPCB",2025-11-18 12:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.96
+site_147,"MD University, Rohtak - HSPCB",2025-11-19 03:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.0
+site_147,"MD University, Rohtak - HSPCB",2025-11-19 04:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.11
+site_147,"MD University, Rohtak - HSPCB",2025-11-19 05:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.13
+site_147,"MD University, Rohtak - HSPCB",2025-11-19 06:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.15
+site_147,"MD University, Rohtak - HSPCB",2025-11-19 07:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.19
+site_147,"MD University, Rohtak - HSPCB",2025-11-19 08:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.22
+site_147,"MD University, Rohtak - HSPCB",2025-11-19 09:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.24
+site_147,"MD University, Rohtak - HSPCB",2025-11-19 10:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.26
+site_147,"MD University, Rohtak - HSPCB",2025-11-19 11:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.27
+site_147,"MD University, Rohtak - HSPCB",2025-11-19 12:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.27
+site_147,"MD University, Rohtak - HSPCB",2025-11-19 13:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.07
+site_147,"MD University, Rohtak - HSPCB",2025-12-11 05:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.04
+site_147,"MD University, Rohtak - HSPCB",2025-12-11 06:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.04
+site_147,"MD University, Rohtak - HSPCB",2025-12-11 07:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.07
+site_147,"MD University, Rohtak - HSPCB",2025-12-11 08:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.09
+site_147,"MD University, Rohtak - HSPCB",2025-12-11 09:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.1
+site_147,"MD University, Rohtak - HSPCB",2025-12-11 10:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.13
+site_147,"MD University, Rohtak - HSPCB",2025-12-11 11:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.14
+site_147,"MD University, Rohtak - HSPCB",2025-12-11 12:30:00,,,REQUIRES_INVESTIGATION,"Extreme negative vertical wind speed (<= -2.0 m/s), strong nocturnal subsidence",,-2.12

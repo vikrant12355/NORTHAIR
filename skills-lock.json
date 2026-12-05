@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "evals-context": {
+      "commit": "b867ec9145750d0ae1ff7f02d35406e9bf2a0b16",
+      "computedHash": "8fbd7421f60bd44b08faf47cbafaeff9f4016ca1430d287932066345a28916b3",
+      "skillPath": ".roo/skills/evals-context/SKILL.md",
+      "source": "RooCodeInc/Roo-Code",
+      "sourceType": "github"
+    },
+    "gravitas": {
+      "commit": "60ad6a8528c10837e3a55b242ac7d17f77d6c5cc",
+      "computedHash": "1590653ccc374bc3d1309d49751d70273a58e51b029ab9808582e0e89a148b66",
+      "skillPath": "skills/gravitas/SKILL.md",
+      "source": "udaysharmadev/Gravitas",
+      "sourceType": "github"
+    },
+    "roo-conflict-resolution": {
+      "commit": "b867ec9145750d0ae1ff7f02d35406e9bf2a0b16",
+      "computedHash": "bd512845665db3442ac9215c8a359bea8bae74fb909a156dc7b09a4a3761b0ef",
+      "skillPath": ".roo/skills/roo-conflict-resolution/SKILL.md",
+      "source": "RooCodeInc/Roo-Code",
+      "sourceType": "github"
+    },
+    "roo-translation": {
+      "commit": "b867ec9145750d0ae1ff7f02d35406e9bf2a0b16",
+      "computedHash": "656482eb6535b5d5d801806fb9284d1105007c207b19af1003ed57c3b735fdc5",
+      "skillPath": ".roo/skills/roo-translation/SKILL.md",
+      "source": "RooCodeInc/Roo-Code",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

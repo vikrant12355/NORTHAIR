@@ -1,0 +1,29 @@
+Column_Header,Parameter,Extracted_Unit,CPCB_Standard_Unit,Measurement_Technology,Is_Standard_Match,Data_Type_Raw,Data_Type_Processed
+Station ID,Station ID,Dimensionless/Categorical,N/A,N/A,N/A,object,object
+State,State,Dimensionless/Categorical,N/A,N/A,N/A,object,object
+City,City,Dimensionless/Categorical,N/A,N/A,N/A,object,object
+Station Name,Station Name,Dimensionless/Categorical,N/A,N/A,N/A,object,object
+Timestamp,Timestamp,Dimensionless/Categorical,N/A,N/A,N/A,object,object
+PM2.5 (µg/m³),PM2.5,µg/m³,µg/m³,Beta-Attenuation Monitoring / Optical,YES,float64,float64
+PM10 (µg/m³),PM10,µg/m³,µg/m³,Beta-Attenuation Monitoring / Optical,YES,float64,float64
+NO (µg/m³),NO,µg/m³,µg/m³,Chemiluminescence,YES,float64,float64
+NO2 (µg/m³),NO2,µg/m³,µg/m³,Chemiluminescence,YES,float64,float64
+NOx (ppb),NOx,ppb,µg/m³,Chemiluminescence,INCONSISTENT/TRANSFORMATION REQUIRED,float64,float64
+NH3 (µg/m³),NH3,µg/m³,µg/m³,Chemiluminescence / Optical,YES,float64,float64
+SO2 (µg/m³),SO2,µg/m³,µg/m³,UV Fluorescence,YES,float64,float64
+CO (mg/m³),CO,mg/m³,mg/m³,Non-Dispersive Infrared (NDIR),YES,float64,float64
+Ozone (µg/m³),Ozone,µg/m³,µg/m³,UV Photometry,YES,float64,float64
+Benzene (µg/m³),Benzene,µg/m³,µg/m³,Gas Chromatography / PID,YES,float64,float64
+Toluene (µg/m³),Toluene,µg/m³,µg/m³,Gas Chromatography / PID,YES,float64,float64
+Xylene (µg/m³),Xylene,µg/m³,µg/m³,Gas Chromatography / PID,YES,float64,float64
+Eth-Benzene (µg/m³),Eth-Benzene,µg/m³,µg/m³,Gas Chromatography / PID,YES,float64,float64
+MP-Xylene (µg/m³),MP-Xylene,µg/m³,µg/m³,Gas Chromatography / PID,YES,float64,float64
+AT (°C),AT,°C,N/A,N/A,N/A,float64,float64
+RH (%),RH,%,%,Capacitive hygrometer,YES,float64,float64
+WS (m/s),WS,m/s,m/s,Ultrasonic anemometer,YES,float64,float64
+WD (deg),WD,deg,deg,Ultrasonic / wind vane,YES,float64,float64
+RF (mm),RF,mm,mm,Tipping bucket rain gauge,YES,float64,float64
+TOT-RF (mm),TOT-RF,mm,mm,Tipping bucket rain gauge,YES,float64,float64
+SR (W/mt2),SR,W/mt2,W/mt2,Pyranometer,YES,float64,float64
+BP (mmHg),BP,mmHg,mmHg,Piezoresistive barometric transducer,YES,float64,float64
+VWS (m/s),VWS,m/s,m/s,Ultrasonic anemometer,YES,float64,float64

@@ -1,49 +1,49 @@
-State,Station ID,City,Station Name,Hours_Recorded_2025,Min_UTC_2025,Max_UTC_2025,In_2025_Data,Days_Recorded_History,Min_Date_History,Max_Date_History,In_Historical_Data
-Chandigarh,site_5127,Chandigarh,"Sector-25, Chandigarh - CPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Chandigarh,site_5491,Chandigarh,"Sector 22, Chandigarh - CPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Chandigarh,site_5582,Chandigarh,"Sector-53, Chandigarh - CPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,3142,2019-08-01,2023-12-31,True
-Delhi,site_1420,Delhi,"Ashok Vihar, Delhi - DPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Delhi,site_1422,Delhi,"Dwarka-Sector 8, Delhi - DPCC ",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Delhi,site_1426,Delhi,"Narela, Delhi - DPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Delhi,site_1429,Delhi,"Nehru Nagar, Delhi - DPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Delhi,site_1431,Delhi,"Patparganj, Delhi - DPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Delhi,site_1434,Delhi,"Wazirpur, Delhi - DPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Haryana,site_5052,Ambala,"Patti Mehar, Ambala - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1770,2019-01-02,2023-12-31,True
-Haryana,site_5045,Bahadurgarh,"Arya Nagar, Bahadurgarh - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Haryana,site_5060,Ballabgarh,"Nathu Colony, Ballabgarh - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1787,2019-01-08,2023-12-31,True
-Haryana,site_5047,Bhiwani,"H.B. Colony, Bhiwani - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1792,2019-01-01,2023-12-31,True
-Haryana,site_5339,Charkhi Dadri,"Mini Secretariat, Charkhi Dadri - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1315,2020-03-03,2023-12-31,True
-Haryana,site_5044,Dharuhera,"Municipal Corporation Office, Dharuhera -  HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1792,2019-01-04,2023-12-31,True
-Haryana,site_263,Faridabad,"Sector- 16A, Faridabad - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Haryana,site_5340,Faridabad,"New Industrial Town, Faridabad - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Haryana,site_5341,Faridabad,"Sector 30, Faridabad - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,6080,2017-01-01,2023-12-31,True
-Haryana,site_5342,Faridabad,"Sector 11, Faridabad - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Haryana,site_5054,Fatehabad,"Huda Sector, Fatehabad - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1722,2019-01-01,2023-12-31,True
-Haryana,site_146,Gurugram,"Vikas Sadan, Gurugram - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Haryana,site_5025,Gurugram,"NISE Gwal Pahari, Gurugram - IMD",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Haryana,site_5344,Gurugram,"Teri Gram, Gurugram - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,6767,2017-01-01,2023-12-31,True
-Haryana,site_5345,Gurugram,"Sector-51, Gurugram - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Haryana,site_5057,Hisar,"Urban Estate-II, Hisar - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1778,2019-01-01,2023-12-31,True
-Haryana,site_5056,Jind,"Police Lines, Jind - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1812,2019-01-01,2023-12-31,True
-Haryana,site_5072,Kaithal,"Rishi Nagar, Kaithal - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1785,2019-02-01,2023-12-31,True
-Haryana,site_5049,Karnal,"Sector-12, Karnal - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1810,2019-01-01,2023-12-31,True
-Haryana,site_5043,Kurukshetra ,"Sector-7, Kurukshetra - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1814,2019-01-07,2023-12-31,True
-Haryana,site_5055,Mandikhera,"General Hospital, Mandikhera(Nuh) - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1765,2019-01-01,2023-12-31,True
-Haryana,site_5039,Manesar,"Sector-2 IMT, Manesar - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1834,2018-12-01,2023-12-31,True
-Haryana,site_5053,Narnaul,"Shastri Nagar, Narnaul - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1789,2019-01-01,2023-12-31,True
-Haryana,site_5050,Palwal ,"Shyam Nagar, Palwal - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Haryana,site_6011,Panchgaon,"Amity University, Panchgaon - IITM",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False
-Haryana,site_161,Panchkula,"Sector-6, Panchkula - HSPCB ",2957,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2225,2017-09-25,2023-12-31,True
-Haryana,site_5048,Panipat,"Sector-18, Panipat - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1706,2019-01-01,2023-12-31,True
-Haryana,site_147,Rohtak,"MD University, Rohtak - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2227,2017-09-21,2023-12-31,True
-Haryana,site_5051,Sirsa,"F-Block, Sirsa - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1784,2019-01-02,2023-12-31,True
-Haryana,site_5041,Sonipat,"Murthal, Sonipat - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1746,2018-12-23,2023-12-31,True
-Haryana,site_5046,Yamuna Nagar,"Gobind Pura, Yamuna Nagar - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,35066,2017-09-22,2023-12-31,True
-Punjab,site_256,Amritsar,"Golden Temple, Amritsar - PPCB",8494,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2366,2017-03-02,2023-12-31,True
-Punjab,site_1549,Bathinda,"Hardev Nagar, Bathinda - PPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1982,2018-06-01,2023-12-31,True
-Punjab,site_1438,Jalandhar,"Civil Line, Jalandhar - PPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2153,2018-02-02,2023-12-31,True
-Punjab,site_1450,Khanna,"Kalal Majra, Khanna - PPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2081,2018-04-01,2023-12-31,True
-Punjab,site_253,Ludhiana,"Punjab Agricultural University, Ludhiana - PPCB",8604,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2345,2017-04-02,2023-12-31,True
-Punjab,site_255,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2353,2017-03-02,2023-12-31,True
-Punjab,site_1437,Patiala,"Model Town, Patiala - PPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2157,2018-02-02,2023-12-31,True
-Punjab,site_1538,Rupnagar,"Ratanpura, Rupnagar - Ambuja Cements",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1999,2018-04-02,2023-12-31,True
+State,Station ID,City,Station Name,Hours_Recorded_2025,Min_UTC_2025,Max_UTC_2025,In_2025_Data,Days_Recorded_History,Min_Date_History,Max_Date_History,In_Historical_Data,Latitude,Longitude,Agency,Canonical_Station_ID,Canonical_Station_Name
+Chandigarh,site_5127,Chandigarh,"Sector-25, Chandigarh - CPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,30.7244,76.7742,CPCC,site_5127,"Sector-25, Chandigarh - CPCC"
+Chandigarh,site_5491,Chandigarh,"Sector 22, Chandigarh - CPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,30.7352,76.7795,CPCC,site_5491,"Sector 22, Chandigarh - CPCC"
+Chandigarh,site_5582,Chandigarh,"Sector-53, Chandigarh - CPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,3142,2019-08-01,2023-12-31,True,30.698,76.79,CPCC,site_5582,"Sector-53, Chandigarh - CPCC"
+Delhi,site_1420,Delhi,"Ashok Vihar, Delhi - DPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.6943,77.1808,DPCC,site_1420,"Ashok Vihar, Delhi - DPCC"
+Delhi,site_1422,Delhi,"Dwarka-Sector 8, Delhi - DPCC ",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.5681,77.0511,DPCC,site_1422,"Dwarka-Sector 8, Delhi - DPCC "
+Delhi,site_1426,Delhi,"Narela, Delhi - DPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.8565,77.1013,DPCC,site_1426,"Narela, Delhi - DPCC"
+Delhi,site_1429,Delhi,"Nehru Nagar, Delhi - DPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.5561,77.256,DPCC,site_1429,"Nehru Nagar, Delhi - DPCC"
+Delhi,site_1431,Delhi,"Patparganj, Delhi - DPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.6338,77.2916,DPCC,site_1431,"Patparganj, Delhi - DPCC"
+Delhi,site_1434,Delhi,"Wazirpur, Delhi - DPCC",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.7046,77.166,DPCC,site_1434,"Wazirpur, Delhi - DPCC"
+Haryana,site_5052,Ambala,"Patti Mehar, Ambala - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1770,2019-01-02,2023-12-31,True,30.3783,76.7762,HSPCB,site_5052,"Patti Mehar, Ambala - HSPCB"
+Haryana,site_5045,Bahadurgarh,"Arya Nagar, Bahadurgarh - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.6986,76.9358,HSPCB,site_5045,"Arya Nagar, Bahadurgarh - HSPCB"
+Haryana,site_5060,Ballabgarh,"Nathu Colony, Ballabgarh - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1787,2019-01-08,2023-12-31,True,28.3382,77.323,HSPCB,site_5060,"Nathu Colony, Ballabgarh - HSPCB"
+Haryana,site_5047,Bhiwani,"H.B. Colony, Bhiwani - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1792,2019-01-01,2023-12-31,True,28.7893,76.1319,HSPCB,site_5047,"H.B. Colony, Bhiwani - HSPCB"
+Haryana,site_5339,Charkhi Dadri,"Mini Secretariat, Charkhi Dadri - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1315,2020-03-03,2023-12-31,True,28.5926,76.2691,HSPCB,site_5339,"Mini Secretariat, Charkhi Dadri - HSPCB"
+Haryana,site_5044,Dharuhera,"Municipal Corporation Office, Dharuhera -  HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1792,2019-01-04,2023-12-31,True,28.2113,76.9601,HSPCB,site_5044,"Municipal Corporation Office, Dharuhera -  HSPCB"
+Haryana,site_263,Faridabad,"Sector- 16A, Faridabad - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.4089,77.3178,HSPCB,site_263,"Sector- 16A, Faridabad - HSPCB"
+Haryana,site_5340,Faridabad,"New Industrial Town, Faridabad - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.4104,77.299,HSPCB,site_5340,"New Industrial Town, Faridabad - HSPCB"
+Haryana,site_5341,Faridabad,"Sector 30, Faridabad - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,6080,2017-01-01,2023-12-31,True,28.404,77.3123,HSPCB,site_5341,"Sector 30, Faridabad - HSPCB"
+Haryana,site_5342,Faridabad,"Sector 11, Faridabad - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.436,77.325,HSPCB,site_5342,"Sector 11, Faridabad - HSPCB"
+Haryana,site_5054,Fatehabad,"Huda Sector, Fatehabad - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1722,2019-01-01,2023-12-31,True,29.5214,75.4594,HSPCB,site_5054,"Huda Sector, Fatehabad - HSPCB"
+Haryana,site_146,Gurugram,"Vikas Sadan, Gurugram - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.4595,77.0266,HSPCB,site_146,"Vikas Sadan, Gurugram - HSPCB"
+Haryana,site_5025,Gurugram,"NISE Gwal Pahari, Gurugram - IMD",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.4257,77.1536,IMD,site_5025,"NISE Gwal Pahari, Gurugram - IMD"
+Haryana,site_5344,Gurugram,"Teri Gram, Gurugram - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,6767,2017-01-01,2023-12-31,True,28.3677,77.0516,HSPCB,site_5344,"Teri Gram, Gurugram - HSPCB"
+Haryana,site_5345,Gurugram,"Sector-51, Gurugram - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.4484,77.0626,HSPCB,site_5345,"Sector-51, Gurugram - HSPCB"
+Haryana,site_5057,Hisar,"Urban Estate-II, Hisar - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1778,2019-01-01,2023-12-31,True,29.1492,75.7217,HSPCB,site_5057,"Urban Estate-II, Hisar - HSPCB"
+Haryana,site_5056,Jind,"Police Lines, Jind - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1812,2019-01-01,2023-12-31,True,29.3159,76.3202,HSPCB,site_5056,"Police Lines, Jind - HSPCB"
+Haryana,site_5072,Kaithal,"Rishi Nagar, Kaithal - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1785,2019-02-01,2023-12-31,True,29.8014,76.3998,HSPCB,site_5072,"Rishi Nagar, Kaithal - HSPCB"
+Haryana,site_5049,Karnal,"Sector-12, Karnal - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1810,2019-01-01,2023-12-31,True,29.6857,76.9905,HSPCB,site_5049,"Sector-12, Karnal - HSPCB"
+Haryana,site_5043,Kurukshetra ,"Sector-7, Kurukshetra - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1814,2019-01-07,2023-12-31,True,29.9695,76.8783,HSPCB,site_5043,"Sector-7, Kurukshetra - HSPCB"
+Haryana,site_5055,Mandikhera,"General Hospital, Mandikhera(Nuh) - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1765,2019-01-01,2023-12-31,True,28.1053,77.0027,HSPCB,site_5055,"General Hospital, Mandikhera(Nuh) - HSPCB"
+Haryana,site_5039,Manesar,"Sector-2 IMT, Manesar - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1834,2018-12-01,2023-12-31,True,28.357,76.9358,HSPCB,site_5039,"Sector-2 IMT, Manesar - HSPCB"
+Haryana,site_5053,Narnaul,"Shastri Nagar, Narnaul - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1789,2019-01-01,2023-12-31,True,28.0442,76.1079,HSPCB,site_5053,"Shastri Nagar, Narnaul - HSPCB"
+Haryana,site_5050,Palwal ,"Shyam Nagar, Palwal - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.1515,77.3233,HSPCB,site_5050,"Shyam Nagar, Palwal - HSPCB"
+Haryana,site_6011,Panchgaon,"Amity University, Panchgaon - IITM",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,0,,,False,28.376,76.983,IITM,site_6011,"Amity University, Panchgaon - IITM"
+Haryana,site_161,Panchkula,"Sector-6, Panchkula - HSPCB ",2957,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2225,2017-09-25,2023-12-31,True,30.6943,76.8605,HSPCB,site_161,"Sector-6, Panchkula - HSPCB "
+Haryana,site_5048,Panipat,"Sector-18, Panipat - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1706,2019-01-01,2023-12-31,True,29.3909,76.9636,HSPCB,site_5048,"Sector-18, Panipat - HSPCB"
+Haryana,site_147,Rohtak,"MD University, Rohtak - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2227,2017-09-21,2023-12-31,True,28.8955,76.5826,HSPCB,site_147,"MD University, Rohtak - HSPCB"
+Haryana,site_5051,Sirsa,"F-Block, Sirsa - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1784,2019-01-02,2023-12-31,True,29.5351,75.0269,HSPCB,site_5051,"F-Block, Sirsa - HSPCB"
+Haryana,site_5041,Sonipat,"Murthal, Sonipat - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1746,2018-12-23,2023-12-31,True,28.9975,77.1026,HSPCB,site_5041,"Murthal, Sonipat - HSPCB"
+Haryana,site_5046,Yamuna Nagar,"Gobind Pura, Yamuna Nagar - HSPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,35066,2017-09-22,2023-12-31,True,30.125,77.2823,HSPCB,site_5046,"Gobind Pura, Yamuna Nagar - HSPCB"
+Punjab,site_256,Amritsar,"Golden Temple, Amritsar - PPCB",8494,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2366,2017-03-02,2023-12-31,True,31.62,74.8765,PPCB,site_256,"Golden Temple, Amritsar - PPCB"
+Punjab,site_1549,Bathinda,"Hardev Nagar, Bathinda - PPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1982,2018-06-01,2023-12-31,True,30.211,74.9455,PPCB,site_1549,"Hardev Nagar, Bathinda - PPCB"
+Punjab,site_1438,Jalandhar,"Civil Line, Jalandhar - PPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2153,2018-02-02,2023-12-31,True,31.326,75.5762,PPCB,site_1438,"Civil Line, Jalandhar - PPCB"
+Punjab,site_1450,Khanna,"Kalal Majra, Khanna - PPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2081,2018-04-01,2023-12-31,True,30.7067,76.2179,PPCB,site_1450,"Kalal Majra, Khanna - PPCB"
+Punjab,site_253,Ludhiana,"Punjab Agricultural University, Ludhiana - PPCB",8604,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2345,2017-04-02,2023-12-31,True,30.91,75.8116,PPCB,site_253,"Punjab Agricultural University, Ludhiana - PPCB"
+Punjab,site_255,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2353,2017-03-02,2023-12-31,True,30.671,76.3105,PPCB,site_255,"RIMT University, Mandi Gobindgarh - PPCB"
+Punjab,site_1437,Patiala,"Model Town, Patiala - PPCB",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,2157,2018-02-02,2023-12-31,True,30.3398,76.3869,PPCB,site_1437,"Model Town, Patiala - PPCB"
+Punjab,site_1538,Rupnagar,"Ratanpura, Rupnagar - Ambuja Cements",8760,2025-01-01 00:00:00,2025-12-31 23:00:00,True,1999,2018-04-02,2023-12-31,True,30.9686,76.5235,Ambuja Cements,site_1538,"Ratanpura, Rupnagar - Ambuja Cements"

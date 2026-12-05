@@ -54,3 +54,7 @@ Thumbs.db
 data/processed/aqi_history_long.csv
 data/processed/air_quality_2025_ist.csv
 
+# GRAVITAS runtime session state (never commit)
+.gravitas/
+
+

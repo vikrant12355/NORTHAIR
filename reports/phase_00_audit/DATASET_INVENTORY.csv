@@ -1,0 +1,29 @@
+Category,Filename,Path,Available,SizeBytes,SizeFormatted,RowCount,ColumnCount
+Raw,stations.csv,E:\VIZAX\data\raw\stations.csv,Yes,2935,2.87 KB,48,4
+Raw,aqi_history_2017_2023.csv,E:\VIZAX\data\raw\aqi_history_2017_2023.csv,Yes,15419052,14.70 MB,102744,29
+Raw,air_quality_hourly_2025.csv,E:\VIZAX\data\raw\air_quality_hourly_2025.csv,Yes,59744602,56.98 MB,414255,28
+Processed Primary,air_quality_2025_ist.parquet,E:\VIZAX _FRONTEND\data\processed\air_quality_2025_ist.parquet,Yes,8073272,7.70 MB,414255,36
+Processed Primary,air_quality_2025_ist.csv,E:\VIZAX _FRONTEND\data\processed\air_quality_2025_ist.csv,Yes,84121963,80.22 MB,414255,36
+Processed Primary,aqi_history_long.parquet,E:\VIZAX _FRONTEND\data\processed\aqi_history_long.parquet,Yes,4032309,3.85 MB,2465856,7
+Processed Primary,aqi_history_long.csv,E:\VIZAX _FRONTEND\data\processed\aqi_history_long.csv,Yes,189349205,180.58 MB,2465856,7
+Processed Primary,station_metadata.parquet,E:\VIZAX _FRONTEND\data\processed\station_metadata.parquet,Yes,9749,9.52 KB,48,12
+Processed Primary,station_metadata.csv,E:\VIZAX _FRONTEND\data\processed\station_metadata.csv,Yes,6629,6.47 KB,48,12
+Processed Analytics,annual_historical_aqi_progression.csv,E:\VIZAX _FRONTEND\data\processed\analytics\annual_historical_aqi_progression.csv,Yes,508,0.50 KB,7,7
+Processed Analytics,calculated_aqi.parquet,E:\VIZAX _FRONTEND\data\processed\analytics\calculated_aqi.parquet,Yes,16999405,16.21 MB,414255,55
+Processed Analytics,city_comparison.parquet,E:\VIZAX _FRONTEND\data\processed\analytics\city_comparison.parquet,Yes,9915,9.68 KB,35,12
+Processed Analytics,diurnal_profiles.parquet,E:\VIZAX _FRONTEND\data\processed\analytics\diurnal_profiles.parquet,Yes,13200,12.89 KB,384,8
+Processed Analytics,historical_aqi_summary.parquet,E:\VIZAX _FRONTEND\data\processed\analytics\historical_aqi_summary.parquet,Yes,9468,9.25 KB,19,13
+Processed Analytics,hotspot_rankings.parquet,E:\VIZAX _FRONTEND\data\processed\analytics\hotspot_rankings.parquet,Yes,29207,28.52 KB,48,32
+Processed Analytics,hourly_pollution.parquet,E:\VIZAX _FRONTEND\data\processed\analytics\hourly_pollution.parquet,Yes,9958,9.72 KB,24,13
+Processed Analytics,missingness_by_variable_2025.csv,E:\VIZAX _FRONTEND\data\processed\analytics\missingness_by_variable_2025.csv,Yes,720,0.70 KB,13,4
+Processed Analytics,monthly_pollution.parquet,E:\VIZAX _FRONTEND\data\processed\analytics\monthly_pollution.parquet,Yes,14947,14.60 KB,48,18
+Processed Analytics,seasonal_pollution.parquet,E:\VIZAX _FRONTEND\data\processed\analytics\seasonal_pollution.parquet,Yes,18042,17.62 KB,20,24
+Processed Analytics,state_comparison.parquet,E:\VIZAX _FRONTEND\data\processed\analytics\state_comparison.parquet,Yes,11571,11.30 KB,4,18
+Processed Analytics,state_particulate_ratio_comparison.csv,E:\VIZAX _FRONTEND\data\processed\analytics\state_particulate_ratio_comparison.csv,Yes,242,0.24 KB,4,4
+Processed Analytics,state_pm10_statistical_comparison.csv,E:\VIZAX _FRONTEND\data\processed\analytics\state_pm10_statistical_comparison.csv,Yes,662,0.65 KB,4,11
+Processed Analytics,state_pm25_statistical_comparison.csv,E:\VIZAX _FRONTEND\data\processed\analytics\state_pm25_statistical_comparison.csv,Yes,641,0.63 KB,4,11
+Processed Analytics,station_rankings.parquet,E:\VIZAX _FRONTEND\data\processed\analytics\station_rankings.parquet,Yes,29207,28.52 KB,48,32
+Processed Analytics,station_vulnerability_and_persistence_metrics.csv,E:\VIZAX _FRONTEND\data\processed\analytics\station_vulnerability_and_persistence_metrics.csv,Yes,7469,7.29 KB,47,12
+Processed Analytics,weather_correlations.csv,E:\VIZAX _FRONTEND\data\processed\analytics\weather_correlations.csv,Yes,5387,5.26 KB,33,10
+Processed Analytics,weather_pearson_correlations.csv,E:\VIZAX _FRONTEND\data\processed\analytics\weather_pearson_correlations.csv,Yes,1567,1.53 KB,9,10
+Processed Analytics,weather_spearman_correlations.csv,E:\VIZAX _FRONTEND\data\processed\analytics\weather_spearman_correlations.csv,Yes,1557,1.52 KB,9,10

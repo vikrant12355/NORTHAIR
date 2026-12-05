@@ -1,0 +1,49 @@
+Station_ID,State,City,Station_Name,Recorded_Hours,Expected_Hours,Coverage_Pct,Earliest_Observation_IST,Latest_Observation_IST,Hours_With_Pollutant,Hours_With_Weather,Missing_Hourly_Intervals
+site_1420,Delhi,Delhi,"Ashok Vihar, Delhi - DPCC",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8683,8760,0
+site_1422,Delhi,Delhi,"Dwarka-Sector 8, Delhi - DPCC ",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8675,8760,0
+site_1426,Delhi,Delhi,"Narela, Delhi - DPCC",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8681,8760,0
+site_1429,Delhi,Delhi,"Nehru Nagar, Delhi - DPCC",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8741,8760,0
+site_1431,Delhi,Delhi,"Patparganj, Delhi - DPCC",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8614,8760,0
+site_1434,Delhi,Delhi,"Wazirpur, Delhi - DPCC",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8684,8760,0
+site_1437,Punjab,Patiala,"Model Town, Patiala - PPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8620,8760,0
+site_1438,Punjab,Jalandhar,"Civil Line, Jalandhar - PPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8631,8760,0
+site_1450,Punjab,Khanna,"Kalal Majra, Khanna - PPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8543,8760,0
+site_146,Haryana,Gurugram,"Vikas Sadan, Gurugram - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2836,8760,0
+site_147,Haryana,Rohtak,"MD University, Rohtak - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2536,8760,0
+site_1538,Punjab,Rupnagar,"Ratanpura, Rupnagar - Ambuja Cements",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,6900,8760,0
+site_1549,Punjab,Bathinda,"Hardev Nagar, Bathinda - PPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8246,8760,0
+site_255,Punjab,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8045,8760,0
+site_5025,Haryana,Gurugram,"NISE Gwal Pahari, Gurugram - IMD",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8391,8760,0
+site_263,Haryana,Faridabad,"Sector- 16A, Faridabad - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,0,8760,0
+site_5340,Haryana,Faridabad,"New Industrial Town, Faridabad - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,4299,8760,0
+site_5055,Haryana,Mandikhera,"General Hospital, Mandikhera(Nuh) - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2898,8760,0
+site_5039,Haryana,Manesar,"Sector-2 IMT, Manesar - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2048,8760,0
+site_5041,Haryana,Sonipat,"Murthal, Sonipat - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2037,8760,0
+site_5044,Haryana,Dharuhera,"Municipal Corporation Office, Dharuhera -  HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,1953,8760,0
+site_5043,Haryana,Kurukshetra ,"Sector-7, Kurukshetra - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2094,8760,0
+site_5045,Haryana,Bahadurgarh,"Arya Nagar, Bahadurgarh - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2849,8760,0
+site_5046,Haryana,Yamuna Nagar,"Gobind Pura, Yamuna Nagar - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,1385,8760,0
+site_5050,Haryana,Palwal ,"Shyam Nagar, Palwal - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2009,8760,0
+site_5047,Haryana,Bhiwani,"H.B. Colony, Bhiwani - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2028,8760,0
+site_5048,Haryana,Panipat,"Sector-18, Panipat - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,1881,8760,0
+site_5049,Haryana,Karnal,"Sector-12, Karnal - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2133,8760,0
+site_5052,Haryana,Ambala,"Patti Mehar, Ambala - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2141,8760,0
+site_5051,Haryana,Sirsa,"F-Block, Sirsa - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,3989,8760,0
+site_5053,Haryana,Narnaul,"Shastri Nagar, Narnaul - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2778,8760,0
+site_5054,Haryana,Fatehabad,"Huda Sector, Fatehabad - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,1931,8760,0
+site_5345,Haryana,Gurugram,"Sector-51, Gurugram - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,4250,8760,0
+site_5341,Haryana,Faridabad,"Sector 30, Faridabad - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,4104,8760,0
+site_5056,Haryana,Jind,"Police Lines, Jind - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2281,8760,0
+site_5057,Haryana,Hisar,"Urban Estate-II, Hisar - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,1876,8760,0
+site_5060,Haryana,Ballabgarh,"Nathu Colony, Ballabgarh - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2085,8760,0
+site_5072,Haryana,Kaithal,"Rishi Nagar, Kaithal - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2068,8760,0
+site_5127,Chandigarh,Chandigarh,"Sector-25, Chandigarh - CPCC",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8429,8760,0
+site_5339,Haryana,Charkhi Dadri,"Mini Secretariat, Charkhi Dadri - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,4140,8760,0
+site_5582,Chandigarh,Chandigarh,"Sector-53, Chandigarh - CPCC",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,7536,8760,0
+site_5491,Chandigarh,Chandigarh,"Sector 22, Chandigarh - CPCC",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,8505,8760,0
+site_5342,Haryana,Faridabad,"Sector 11, Faridabad - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,4046,8760,0
+site_5344,Haryana,Gurugram,"Teri Gram, Gurugram - HSPCB",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,2991,8760,0
+site_6011,Haryana,Panchgaon,"Amity University, Panchgaon - IITM",8760,8760,100.0,2025-01-01 05:30:00,2026-01-01 04:30:00,7842,8760,0
+site_253,Punjab,Ludhiana,"Punjab Agricultural University, Ludhiana - PPCB",8604,8760,98.22,2025-01-01 05:30:00,2026-01-01 04:30:00,8587,8604,156
+site_256,Punjab,Amritsar,"Golden Temple, Amritsar - PPCB",8494,8760,96.96,2025-01-01 05:30:00,2026-01-01 04:30:00,8493,8494,266
+site_161,Haryana,Panchkula,"Sector-6, Panchkula - HSPCB ",2957,8760,33.76,2025-01-01 05:30:00,2026-01-01 04:30:00,2957,2957,5803
