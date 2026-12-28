@@ -88,8 +88,8 @@ The system employs a decoupled, modular architecture designed for high throughpu
 
 1. **Clone the repository:**
    ```bash
-   git clone <repo-url>
-   cd "VIZAX _FRONTEND"
+   git clone https://github.com/vikrant12355/NORTHAIR.git
+   cd NORTHAIR
    ```
 
 2. **Install all dependencies:**
