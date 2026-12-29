@@ -218,3 +218,14 @@ Base URL: `/api/v1`
 Developed for **VIZ-A-THON 2026: Open Data Visualization Challenge**.  
 All datasets are derived from official Central Pollution Control Board (CPCB) continuous ambient air quality monitoring telemetry and standardized under the Ministry of Environment, Forest & Climate Change (MoEFCC) guidelines.
 
+
+
+---
+
+## Data sources & limitations
+
+All datasets in this project are derived from official Central Pollution Control Board (CPCB) continuous ambient air quality monitoring data, as credited above. Keep the following scope in mind when reading the dashboards:
+
+- **Station coverage:** Air-quality readings come from the 48 CAAQMS stations described at the top of this README, so they represent conditions at those monitoring locations in Northern India, not every locality in the region.
+- **Record periods:** The bundled datasets cover 414,255 hourly measurements from 2025 and 2,465,856 historical records from 2017–2023; charts and comparisons are limited to the periods present in those processed Parquet files.
+- **Deployment:** The Vercel deployment is frontend-only. Features that call the REST API require the Node.js/Express backend (with its DuckDB/Parquet data) to be running separately, as described under Installation.
